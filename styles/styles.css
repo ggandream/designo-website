@@ -56,6 +56,18 @@
   src: local('Arial');
 }
 
+@font-face {
+  font-family: Jost;
+  font-weight: 500;
+  src: url('/fonts/Jost-Medium.woff2');
+}
+
+@font-face {
+  font-family: Jost;
+  font-weight: 400;
+  src: url('/fonts/Jost-Regular.woff2');
+}
+
 @media (width >= 900px) {
   :root {
     /* body sizes */
