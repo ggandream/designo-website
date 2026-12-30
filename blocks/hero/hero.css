@@ -5,13 +5,13 @@
 
 .hero {
     background: var(--accent-color);
-    padding: 80px 24px 460px;
+    padding: 80px 24px 451px;
     position: relative;
     overflow: hidden;
     background-image: url("/icons/bg-pattern-hero-home.svg");
     background-repeat: no-repeat;
     background-position: left 0 center;
-    background-size: 176%;
+    background-size: 168%;
 }
 
 .hero > div > div {
@@ -32,10 +32,10 @@
     margin: 0;
 }
 
-.hero p {
+.hero p:first-of-type {
     color: var(--white-color);
     margin-top: 0;
-    margin-bottom: 24px;
+    margin-bottom: 10px;
     text-align: center;
     font-family: Jost, sans-serif;
     font-size: 15px;
@@ -45,14 +45,16 @@
 }
 
 .button-wrapper{
-    height: fit-content;
+    margin: 0;
+    display: flex;
+    justify-content: center;
 }
 
 .hero img {
     width: 100%;
     scale: 1.1;
     position: absolute;
-    bottom: -20%;
+    bottom: -22.5%;
     left: 1.5%;
     vertical-align: top;
 }
